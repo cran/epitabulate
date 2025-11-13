@@ -1,0 +1,29 @@
+
+The goal of {epitabulate} is to facilitate producing tables for descriptive 
+epidemiological analysis. This is a product of the R4EPIs project; learn more at https://r4epi.github.io/sitrep/
+
+## Installation
+
+You can install {epitabulate} from CRAN:
+
+``` r
+install.packages("epitabulate")
+```
+
+<details>
+<!--
+NOTE: everything inside the details tag will be collapsed and effectively
+hidden from the user
+-->
+<summary style='text-decoration: underline'>Click here for alternative installation options</summary>
+
+You can also install the in-development version from GitHub using the {remotes}
+package (but there's no guarantee that it will be stable):
+
+```{r eval = FALSE}
+# install.packages("remotes")
+remotes::install_github("R4EPI/epitabulate") 
+```
+
+</details>
+
